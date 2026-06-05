@@ -1,16 +1,43 @@
-# React + Vite
+# Online Quiz Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
+Online Quiz Platform is a modern, responsive web-based application designed to simplify the process of creating, managing, and attempting quizzes. The platform provides an interactive environment for users to participate in assessments with smooth transitions and real-time feedback.
 
-Currently, two official plugins are available:
+## Features
+* User Registration and Login
+* Quiz Creation and Management
+* Multiple Choice Questions (MCQs)
+* Automated Score Calculation
+* Real-Time Result Display
+* User-Friendly Dashboard
+* Beautiful UI Animations & Micro-interactions
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Objectives
+* Provide a seamless online assessment experience.
+* Automate quiz evaluation and scoring.
+* Improve accessibility of educational assessments.
+* Enable efficient quiz administration and performance tracking.
 
-## React Compiler
+## Technology Stack
+* **Frontend Library:** React 19
+* **Build Tool:** Vite 8 (for ultra-fast development and performance)
+* **Styling Framework:** Tailwind CSS v4 & PostCSS
+* **Animations:** Framer Motion (for crisp, smooth UI transitions)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## System Workflow
+1. User registers or logs into the platform.
+2. Users select and attempt available quizzes.
+3. Answers are submitted for evaluation.
+4. The system calculates scores automatically.
+5. Results are displayed and stored for future reference.
 
-## Expanding the ESLint configuration
+## Future Enhancements
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Timer-Based Assessments.
+* Leaderboard and Rankings.
+* Certificate Generation.
+* Question Categories and Difficulty Levels.
+* Analytics Dashboard.
+
+## Author
+Sparsh Mehta
