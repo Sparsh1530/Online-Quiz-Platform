@@ -1,43 +1,49 @@
 # Online Quiz Platform
 
 ## Overview
-Online Quiz Platform is a modern, responsive web-based application designed to simplify the process of creating, managing, and attempting quizzes. The platform provides an interactive environment for users to participate in assessments with smooth transitions and real-time feedback.
 
-## Features
-* User Registration and Login
+Online Quiz Platform is a web-based application designed to streamline the creation, management, and participation of online assessments. The platform provides an intuitive interface for users to attempt quizzes while enabling efficient quiz administration and automated evaluation.
+
+## Key Features
+
+* User Registration and Authentication
 * Quiz Creation and Management
-* Multiple Choice Questions (MCQs)
+* Multiple Choice Question (MCQ) Support
 * Automated Score Calculation
-* Real-Time Result Display
-* User-Friendly Dashboard
-* Beautiful UI Animations & Micro-interactions
+* Real-Time Result Generation
+* Responsive and User-Friendly Interface
+* Performance Tracking and Assessment Management
 
-## Project Objectives
-* Provide a seamless online assessment experience.
-* Automate quiz evaluation and scoring.
-* Improve accessibility of educational assessments.
-* Enable efficient quiz administration and performance tracking.
+## Objectives
+
+* Simplify the online assessment process.
+* Automate quiz evaluation and result generation.
+* Enhance accessibility to educational assessments.
+* Improve user engagement through an intuitive interface.
 
 ## Technology Stack
-* **Frontend Library:** React 19
-* **Build Tool:** Vite 8 (for ultra-fast development and performance)
-* **Styling Framework:** Tailwind CSS v4 & PostCSS
-* **Animations:** Framer Motion (for crisp, smooth UI transitions)
 
-## System Workflow
-1. User registers or logs into the platform.
-2. Users select and attempt available quizzes.
-3. Answers are submitted for evaluation.
-4. The system calculates scores automatically.
-5. Results are displayed and stored for future reference.
+* React
+* Vite
+* Tailwind CSS
+* Framer Motion
+
+## Workflow
+
+1. Users register and log in to the platform.
+2. Available quizzes are displayed through the dashboard.
+3. Users attempt quizzes and submit their responses.
+4. The system evaluates answers automatically.
+5. Scores and results are generated instantly.
 
 ## Future Enhancements
 
-* Timer-Based Assessments.
-* Leaderboard and Rankings.
-* Certificate Generation.
-* Question Categories and Difficulty Levels.
-* Analytics Dashboard.
+* Timer-Based Assessments
+* Leaderboard and Ranking System
+* Certificate Generation
+* Advanced Analytics Dashboard
+* Question Categorization and Difficulty Levels
 
 ## Author
-Sparsh Mehta
+
+**Sparsh Mehta**
